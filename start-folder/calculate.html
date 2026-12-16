@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>電卓</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>電卓</h1>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="../index.html">ホーム</a></li>
+                <li><a href="contact.html">お問い合わせ</a></li>
+                <li><a href="work.html">課題一覧</a></li>
+                <li><a href="calculate.html">電卓</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>電卓アプリ</h2>
+
+        <label for="value1">値1</label>
+        <input type="number" id="value1" step="any">
+
+        <label for="value2">値2</label>
+        <input type="number" id="value2" step="any">
+
+        <label for="operator">演算子</label>
+        <select id="operator">
+            <option value="+">＋ 足し算</option>
+            <option value="-">－ 引き算</option>
+            <option value="*">× 掛け算</option>
+            <option value="/">÷ 割り算</option>
+        </select>
+
+        <h2>計算結果</h2>
+        <p id="result" aria-live="polite">
+            両方の数値を入力してください
+        </p>
+    </main>
+
+    <script src="calculate.js"></script>
+
+</body>
+</html>
